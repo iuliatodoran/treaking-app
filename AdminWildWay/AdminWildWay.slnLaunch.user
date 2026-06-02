@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "..\\AdminWildWay.Api\\AdminWildWay.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WatchApp\\WatchApp.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
